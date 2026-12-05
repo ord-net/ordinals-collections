@@ -2786,6 +2786,15 @@
     "slug": "escher_punk_edition_by_viola"
   },
   {
+    "name": "Euphoria by TDUBS",
+    "type": "parent",
+    "ids": [
+      "be73367cb13935c978d46fc575ba7bde69e2e4f1d91972a94fac2922df6c6675i0"
+    ],
+    "slug": "euphoria",
+    "x": "tbdoubleu"
+  },
+  {
     "name": "Event Horizon by Nullish",
     "type": "gallery",
     "id": "546af248efc2cccade8337dc2fbe407855bdbfe8d432989e86f625d99ca67266i0",
