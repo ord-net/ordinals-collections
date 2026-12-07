@@ -5332,6 +5332,15 @@
     "slug": "parapunks"
   },
   {
+    "name": "Parasite by Harto",
+    "type": "parent",
+    "ids": [
+      "abeb16b0870394dbd23be5ad270825718fc1bd9ea2d6af515b0d8ce9dcfe3253i0"
+    ],
+    "slug": "parasitebyharto",
+    "x": "harto_fr"
+  },
+  {
     "name": "Parasite Power Edition by Viola MissCode",
     "type": "parent",
     "ids": [
@@ -5780,6 +5789,12 @@
     ],
     "slug": "quantum_cats",
     "x": "TaprootWizards"
+  },
+  {
+    "name": "Quantum Foxes",
+    "type": "gallery",
+    "id": "f6155bbef802a083553a0bcd5258d804678a088970256dc71934e3b18c65e205i0",
+    "slug": "quantum-foxes"
   },
   {
     "name": "Quantum Jump Editions by Dr. Bill Kolomyjec",
