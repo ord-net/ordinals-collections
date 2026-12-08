@@ -1856,6 +1856,15 @@
     "slug": "change-the-world-with-hash"
   },
   {
+    "name": "Chaos by Buitrago",
+    "type": "parent",
+    "ids": [
+      "9a598b4fc313ec337bae82ee54efe953766ad752cd5654bcfa2d402c73ee4d9ai0"
+    ],
+    "slug": "chaosbybuitrago",
+    "x": "buitrago91"
+  },
+  {
     "name": "Chaos Guild by Karmelo",
     "type": "parent",
     "ids": [
@@ -6721,6 +6730,15 @@
     "x": "E_Pieraccini_"
   },
   {
+    "name": "Synesthesis by Buitrago",
+    "type": "parent",
+    "ids": [
+      "7f62be4d333e0edb51118de9604ff6e29b5c43f5e06ceabf4879a7674d88ec07i0"
+    ],
+    "slug": "syn",
+    "x": "buitrago91"
+  },
+  {
     "name": "Synthesis by OTO",
     "type": "gallery",
     "id": "95928fc341ea2a50669e57f291c6a832e49dd83ebb70cf1fe9443fe4f509dd4ei0",
@@ -7352,6 +7370,13 @@
     "id": "a3bc6d987d2706f4c8cd30716fb4f0bee38046d50f6aaa15d2589fa8df2f17aei0",
     "slug": "trollbox",
     "x": "strangersolemn"
+  },
+  {
+    "name": "Troomps",
+    "type": "gallery",
+    "id": "c05754623d85a5eb73c59e585a0a6c0058ee53d1a334937637bc9b827f27f0f1i0",
+    "slug": "troomps",
+    "x": "yugetoshibtc"
   },
   {
     "name": "Trump Bitcoin Digital Trading Cards",
