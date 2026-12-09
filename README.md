@@ -61,4 +61,4 @@ The [`legacy/`](legacy/) directory contains collection data originally sourced f
 
 ### Credits
 
-Joint initiative by **The Wizards of Ord**
+Initiative by **[◉RD](https://ord.net)**
