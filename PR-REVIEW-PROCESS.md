@@ -8,7 +8,7 @@ cp .env.example .env
 
 ./scripts/review-pr.sh 13 14 15
 # or with URLs:
-./scripts/review-pr.sh https://github.com/TheWizardsOfOrd/ordinals-collections/pull/13
+./scripts/review-pr.sh https://github.com/ord-net/ordinals-collections/pull/13
 ```
 
 ## Prerequisites

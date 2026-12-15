@@ -30,7 +30,7 @@ if [[ -f "$ENV_FILE" ]]; then
   set +a
 fi
 
-REPO="TheWizardsOfOrd/ordinals-collections"
+REPO="ord-net/ordinals-collections"
 ORD_BASE="${ORD_BASE:-https://charlie.ordinals.net}"
 ME_API="https://api-mainnet.magiceden.us"
 SATFLOW_API="https://api.satflow.com/v1"
