@@ -467,6 +467,13 @@
     "x": "8thproject1"
   },
   {
+    "name": "Acoustic Puppets",
+    "type": "gallery",
+    "id": "1edaea353a8981bf864c007c6ec30f00f041e36825005171dd25798474714266i0",
+    "slug": "fake_bitcoin_puppets",
+    "x": "Dukehoek"
+  },
+  {
     "name": "ACSM by Nullish",
     "type": "gallery",
     "id": "353dd9713ad86f1b3c00232875d5e61cd83e6b752b0ecee416c2988023e48e84i0",
@@ -505,6 +512,13 @@
     ],
     "slug": "ahmspbyep",
     "x": "E_Pieraccini_"
+  },
+  {
+    "name": "AI:Space Quest",
+    "type": "gallery",
+    "id": "e6efbacf2d69e72cf688f14a38801408a7ef687fd6c565474805cc54d5ab2c32i0",
+    "slug": "ai-spacequest",
+    "x": "AISpaceQuest"
   },
   {
     "name": "AILU",
@@ -3347,6 +3361,16 @@
     "x": "PawelDudko"
   },
   {
+    "name": "Glitched Gold by Sir Gadfly",
+    "type": "gallery",
+    "id": "c32772d46319dafad79fa42880923d873d19c9f19c1d5e377835a43f7d01e38fi0",
+    "slug": "glitched_gold",
+    "x": [
+      "Glitched_Gold",
+      "Sir_Gadfly"
+    ]
+  },
+  {
     "name": "GNight Punks BTC",
     "type": "gallery",
     "id": "75191072569280b47686f626e7166a241b974f4d3d979597cedf88c09a3df965i0",
@@ -5879,6 +5903,13 @@
     "slug": "bitcoin-radbros"
   },
   {
+    "name": "RAGE FREAKS",
+    "type": "gallery",
+    "id": "44a2d6594dd5b8f529fa50ab73e218ecb8496058d4bb327e0f99d7c278f5a052i0",
+    "slug": "rage-freaks",
+    "x": "LorsOnChain"
+  },
+  {
     "name": "Raining Satoshis",
     "type": "parent",
     "ids": [
@@ -6203,6 +6234,16 @@
     "slug": "satoshi_x_pfp"
   },
   {
+    "name": "Satoshians by Stellar Labs",
+    "type": "gallery",
+    "id": "43c5e2fce15b1d6ae0926a68ac20040038faaddfa3171a1b7da144f2519a4b21i0",
+    "slug": "satoshians",
+    "x": [
+      "SatoshiansBTC",
+      "ToshiNakamodo"
+    ]
+  },
+  {
     "name": "SATS",
     "type": "gallery",
     "id": "5e8a244568b1cfd9812d18c98938a5ec2b0fc52e5ac41a06aff724f32d455b67i0",
@@ -6439,6 +6480,13 @@
     "id": "fb22368d38a5be7f0898cdebc9546c4c20badb0d34ee1cc9f0505f0e98c8e2fbi0",
     "slug": "smoke-and-company",
     "x": "hafftka"
+  },
+  {
+    "name": "Snow City",
+    "type": "gallery",
+    "id": "2e54db023bdbc5b2cc2af1ca1a82a1a85872945805bb63162a3c071dc7359586i0",
+    "slug": "snowcity",
+    "x": "423_hugo"
   },
   {
     "name": "SOCIALAGE",
