@@ -3412,6 +3412,13 @@
     "slug": "goldrush"
   },
   {
+    "name": "Goosinals",
+    "type": "gallery",
+    "id": "b307a10cc4d7e0260144d91b6034ca56615d928ef1bff65356718c7d483e0a4ai0",
+    "slug": "goosinals",
+    "x": "Goosinals"
+  },
+  {
     "name": "gPepe",
     "type": "parent",
     "ids": [
