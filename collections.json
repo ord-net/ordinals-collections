@@ -5553,6 +5553,14 @@
     "slug": "pixel-pepes"
   },
   {
+    "name": "Pixel World",
+    "type": "parent",
+    "ids": [
+      "f404d2e56c47d29e63d38d3789ffc5893b1df48b4dedd8d9c7107b5b662cd327i0"
+    ],
+    "slug": "pixel-world"
+  },
+  {
     "name": "Pixelated Hallucinations by Eka",
     "type": "parent",
     "ids": [
