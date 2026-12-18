@@ -3489,6 +3489,13 @@
     "slug": "grifters"
   },
   {
+    "name": "grit n glitch by Sir Gadfly",
+    "type": "gallery",
+    "id": "c640a15900c34dc477d42a5bf46a454093418f52462b1daeb46ebc03ff853208i0",
+    "slug": "grit",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "Grizzy",
     "type": "parent",
     "ids": [
@@ -3521,6 +3528,20 @@
     ],
     "slug": "gyrifract",
     "x": "karmelo"
+  },
+  {
+    "name": "h00ded by Sir Gadfly",
+    "type": "gallery",
+    "id": "ebbbf21279faaca38d9b6d30e80e659e738b9ce221d260ce1fc8094d5024319di0",
+    "slug": "h00ded",
+    "x": "Sir_Gadfly"
+  },
+  {
+    "name": "h00dsy by Sir Gadfly",
+    "type": "gallery",
+    "id": "f40d5d1f21bdd3c6e6f8bbdce0611b262e082b8452bf72f4ed1f4b9530894f74i0",
+    "slug": "h00dsy",
+    "x": "Sir_Gadfly"
   },
   {
     "name": "Hafftka 1/1's",
@@ -6109,6 +6130,13 @@
     "x": "DocT___"
   },
   {
+    "name": "rhetoric of revolution by Sir Gadfly",
+    "type": "gallery",
+    "id": "aa1d6460b44cbb946e27294fffcea61b18a83522ecb7e8971af09b711c4fff70i0",
+    "slug": "rhetoric",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "River Run Still (7) by Zoe Louise",
     "type": "gallery",
     "id": "dad9fe50b8db0b1e8578b1db1ffda7815f669b20deae23438c8a6dfd1255be4ei0",
@@ -7255,6 +7283,15 @@
     ],
     "slug": "the-sixty-four-hexagrams",
     "x": "MeekaDakeeM"
+  },
+  {
+    "name": "The Stoned Rat JPEG Cult",
+    "type": "parent",
+    "ids": [
+      "ed44c84d774edd1938470643bbf955370d7e47875195a86e1ec3699aa842f758i0"
+    ],
+    "slug": "the-stoned-rat-jpeg-cult",
+    "x": "rassiebrah"
   },
   {
     "name": "The Storm by Andrew Hooker",
