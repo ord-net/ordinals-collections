@@ -3170,6 +3170,13 @@
     "slug": "fudonbtc"
   },
   {
+    "name": "FUDSTONE by Sir Gadfly",
+    "type": "gallery",
+    "id": "9d4ec416c3a80ed7ccea86b7369c7d74af74cc5387510ceb620cce63473ac9efi0",
+    "slug": "fudstone",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "Fukuhedrons",
     "type": "parent",
     "ids": [
@@ -3542,6 +3549,16 @@
     "id": "ebbbf21279faaca38d9b6d30e80e659e738b9ce221d260ce1fc8094d5024319di0",
     "slug": "h00ded",
     "x": "Sir_Gadfly"
+  },
+  {
+    "name": "h00dlums by Sir Gadfly",
+    "type": "gallery",
+    "id": "d9087fdc16c4b02d844428a03420385c6640328f40d1709cfc6a05e9aee8c815i0",
+    "slug": "h00dlums",
+    "x": [
+      "h00dlums_BTC",
+      "Sir_Gadfly"
+    ]
   },
   {
     "name": "h00dsy by Sir Gadfly",
@@ -4515,6 +4532,13 @@
       "fb726a48f618ffc5f55c7edf7d55ca7babc778b7f3dec563aec08315933c389bi0"
     ],
     "slug": "my-brain-on-chain-by-doct"
+  },
+  {
+    "name": "MY MEMES by LORS",
+    "type": "gallery",
+    "id": "ef77d43bc4e7fe000ebbf92b80f466dce62137f9f8dd233f6a6872046bcee201i0",
+    "slug": "my-memes",
+    "x": "LorsOnChain"
   },
   {
     "name": "Mystic Pepe",
