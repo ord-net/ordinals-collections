@@ -4238,6 +4238,13 @@
     "slug": "lurkersbtc"
   },
   {
+    "name": "M3RRY GLITCHMAS from Sir Gadfly",
+    "type": "gallery",
+    "id": "863e9448cb11af8197af98d6437d19e49c350d1c191387ba0f1bd8cec1084303i0",
+    "slug": "glitchmas",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "Ma ville en quatre temps by Lemonhaze",
     "type": "parent",
     "ids": [
@@ -6050,6 +6057,13 @@
       "3e336a4c7376df89a37c3c218a4eeec6e05fd47e14cc84c7e1db97b552e89622i0"
     ],
     "slug": "reality_exe"
+  },
+  {
+    "name": "recc0de by Sir Gadfly",
+    "type": "gallery",
+    "id": "aa19dd1b6c99f3ce36c45ccd63e581731ff424f008c1f4e65d7fc868156804aai0",
+    "slug": "recc0de",
+    "x": "Sir_Gadfly"
   },
   {
     "name": "Recursions by Billy Restey",
