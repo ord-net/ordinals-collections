@@ -5094,8 +5094,9 @@
   {
     "name": "Ordimutants",
     "type": "gallery",
-    "id": "a11a87829cb6a6169311322d9268aa64c89d4457079cbf4d33887819c25dec70i0",
-    "slug": "ordimutants"
+    "id": "93606daf1223ff3674ce9cd68e587b8f8f66e5d4fefe062537de7815b8b8c001i0",
+    "slug": "ordimutants",
+    "x": "ordimutants"
   },
   {
     "name": "Ordinal Birds",
