@@ -2192,10 +2192,24 @@
     "slug": "crypto_freqs"
   },
   {
+    "name": "Crypto Wives",
+    "type": "gallery",
+    "id": "6d3084d4218a6356c770ce22c0335c2a8bf90771b3c987e1998dfbc6b11cd326i0",
+    "slug": "cryptowives",
+    "x": "CryptoWives"
+  },
+  {
     "name": "Cryptomancers",
     "type": "gallery",
     "id": "8d9abf2887b2ed1636494a2adcff0fb2d12ea4992645165add99f6b96309b320i0",
     "slug": "bcg_cryptomancers"
+  },
+  {
+    "name": "Cryptowives Special Spooky Edition",
+    "type": "gallery",
+    "id": "a85d0ebb8297e901dfbf0c961fd5fc36e2e6f8dc9b8ff9a483f182fa0a58994fi0",
+    "slug": "cryptowives-spooky-ed",
+    "x": "CryptoWives"
   },
   {
     "name": "CULTURE SCULPTURES",
