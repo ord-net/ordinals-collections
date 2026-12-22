@@ -1376,10 +1376,24 @@
     "x": "BITFOOTS_"
   },
   {
+    "name": "bitGlitch by Sir Gadfly",
+    "type": "gallery",
+    "id": "e38f6f3350fd7eb9f0072e1cb96db5ff24f5db59f1ae3556838fd801301e20bci0",
+    "slug": "bitglitch",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "BitGlyphs",
     "type": "gallery",
     "id": "6e335b2c4e8ed0476b902c4d9ce6704d9133d89f13a0ddb26fd86eb5783781b8i0",
     "slug": "bitglyphs"
+  },
+  {
+    "name": "bitLord by Sir Gadfly",
+    "type": "gallery",
+    "id": "2945dec5e9d4bd2f2b7c780c86370aa1b750f44436f4124b8623796972e3704di0",
+    "slug": "bitlord",
+    "x": "Sir_Gadfly"
   },
   {
     "name": "Bitmap City Vol. 1 by CRFTD",
@@ -2447,6 +2461,13 @@
     "x": "mlodotart"
   },
   {
+    "name": "Diptych of Defiance by Sir Gadfly",
+    "type": "gallery",
+    "id": "5300ed122e143a6ef14419a2bec3593e04163e27fbb9b198cb13a5ec5b4cfb09i0",
+    "slug": "diptych-of-defiance",
+    "x": "Sir_Gadfly"
+  },
+  {
     "name": "Discography by Lemonhaze",
     "type": "gallery",
     "id": "a7ceb1ffd9a8467de17b406ccf1c9f4429e07670e11df1a6af5527d78bf6f62ai0",
@@ -2678,6 +2699,13 @@
     "id": "cd9a9cdd894ad3cff222954c21f22a7028f1f707e43404b66d925a8493db2e20i0",
     "slug": "early-hafftka-1of1s",
     "x": "hafftka"
+  },
+  {
+    "name": "Echoes of Chaos",
+    "type": "gallery",
+    "id": "459fe2cf7fc57c293a02c3dfd1d0c8f374cbbbc20e45461d029acdf00ff45db8i0",
+    "slug": "echoes_of_chaos",
+    "x": "_topcats"
   },
   {
     "name": "Echoes of Midnight on the Ridge by Kanetix",
@@ -4347,6 +4375,20 @@
     "x": "Ordinals10K"
   },
   {
+    "name": "Mesh Beatles",
+    "type": "gallery",
+    "id": "2896039c6cb39a1ece2b33f5f8c351522eed59734d7c1170a3fd4059e411ed35i0",
+    "slug": "mesh-beatles",
+    "x": "MeshBeatles"
+  },
+  {
+    "name": "Mesh Spirits",
+    "type": "gallery",
+    "id": "7ecc35b07cd613f6ff8b31e685e90d16c9220174736ee0fae9f8a5d2fb88d79ci0",
+    "slug": "meshspirit",
+    "x": "MeshBeatles"
+  },
+  {
     "name": "Metablends",
     "type": "parent",
     "ids": [
@@ -5309,6 +5351,18 @@
     "slug": "ordinooki"
   },
   {
+    "name": "ORDOK Kageshima",
+    "type": "parent",
+    "ids": [
+      "32620464a6197031b1d7d6071de84bc8d4740aa05f2c2b8f0a6795e306544039i0"
+    ],
+    "slug": "ordok",
+    "x": [
+      "ShieldedNaka",
+      "Ob1_Wan_Satoshi"
+    ]
+  },
+  {
     "name": "OrdRain",
     "type": "gallery",
     "id": "a8e3b4baf55a1236459f7f05f25154b9eb2e98d8b9e0e154d4108309a96f8af6i0",
@@ -5793,6 +5847,13 @@
       "6aa9c5ab6924356326f2b18083f79eb473e0e43227d6db09cb03b15e215540c8i0"
     ],
     "slug": "porta-nefesh"
+  },
+  {
+    "name": "Portal 🔊 by Sir Gadfly",
+    "type": "gallery",
+    "id": "230eb4de9bc8b1a65b729be22f49b765e22d95d36d582f335d4d85c5ef96ded7i0",
+    "slug": "portal-gadfly",
+    "x": "Sir_Gadfly"
   },
   {
     "name": "Portrait 2490 by Lemonhaze",
@@ -7895,6 +7956,13 @@
     "id": "719910b73c9278faab3756c8b0935c8596101f98aa9aba075cf554c7f90e4037i0",
     "slug": "within-reach",
     "x": "millasi_"
+  },
+  {
+    "name": "Wizardz",
+    "type": "gallery",
+    "id": "888a5e435de1b82f3664ce5f6648d1c4cf5a5a681a912ffdd3dbdbd89d672e72i0",
+    "slug": "wizardz",
+    "x": "wizardzBTC"
   },
   {
     "name": "Wizzy",
