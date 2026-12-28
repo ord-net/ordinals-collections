@@ -1825,6 +1825,15 @@
     "x": "burst_cryptoart"
   },
   {
+    "name": "Butterface",
+    "type": "parent",
+    "ids": [
+      "1b934c4d4899a620dc802cdb397eae3c0648b9c3810f3a2cc42e7e15790bc27fi0"
+    ],
+    "slug": "butterface",
+    "x": "pffffffffle"
+  },
+  {
     "name": "C.A.T. (Cats Against TradFi)",
     "type": "parent",
     "ids": [
@@ -1879,6 +1888,13 @@
     "id": "cb421752e930ed6ae95d1e0dc4ae39b31f5cba382ad6268ff759c7a7a8d406adi0",
     "slug": "captain-hook",
     "x": "hafftka"
+  },
+  {
+    "name": "Carnival Spin Art Circa 1970's",
+    "type": "gallery",
+    "id": "203bdc444518e48fa3a7af688b26e631eb147b1418d6ec34a99f55177165c18bi0",
+    "slug": "carnival-spin-art-circa-1970s",
+    "x": "SatoshiMsak2026"
   },
   {
     "name": "Catrin Fibz",
@@ -5163,6 +5179,13 @@
     "x": "ord_cast"
   },
   {
+    "name": "OrdCraft",
+    "type": "gallery",
+    "id": "e10e6063d488c6822c199ed24901b3be037f0307e4556326771ab1dcc111ba2fi0",
+    "slug": "ordcraft",
+    "x": "Ordcraft_World"
+  },
+  {
     "name": "Ordenza",
     "type": "parent",
     "ids": [
@@ -5438,6 +5461,13 @@
       "a820bc531524a7fac1cdbce3d909a5312b9e51ab390adbd315d14337029fd422i0"
     ],
     "slug": "tism"
+  },
+  {
+    "name": "Original Art By SatoshiMsak2026",
+    "type": "gallery",
+    "id": "f65978d922cb0143d2782b89a0383831f7a5f6584529410c6faf01e78ce5935bi0",
+    "slug": "original-art-from-satoshimsak2026",
+    "x": "SatoshiMsak2026"
   },
   {
     "name": "original art by sepim_art",
