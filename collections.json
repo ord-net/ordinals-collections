@@ -1526,6 +1526,13 @@
     "x": "mdv_btc"
   },
   {
+    "name": "Blockhead Frogs",
+    "type": "gallery",
+    "id": "06c78949db321cc1f3917c448f6f9f6fd50894f351a3dabe994ddabf44cb480ei0",
+    "slug": "blockhead-frogs",
+    "x": "Satoshi_Sloth"
+  },
+  {
     "name": "BLOCKHEADS",
     "type": "parent",
     "ids": [
@@ -4645,6 +4652,13 @@
     "slug": "my-brain-on-chain-by-doct"
   },
   {
+    "name": "My First Bitcoin Ordinal",
+    "type": "gallery",
+    "id": "c3a884ee8956b736f720df08aa00dcdb51c9a220ed5cbda429fe90fa39f1306ci0",
+    "slug": "my-first-bitcoin-ordinal",
+    "x": "SatoshiMsak2026"
+  },
+  {
     "name": "MY MEMES by LORS",
     "type": "gallery",
     "id": "ef77d43bc4e7fe000ebbf92b80f466dce62137f9f8dd233f6a6872046bcee201i0",
@@ -6497,10 +6511,24 @@
     ]
   },
   {
+    "name": "SatoshiMsak2026 Top Picks",
+    "type": "gallery",
+    "id": "0c82181ec094c3c7a530f973b090bbf8098386e34b072627ee318bc29b680aedi0",
+    "slug": "satoshimsak2026-top-picks",
+    "x": "SatoshiMsak2026"
+  },
+  {
     "name": "SATS",
     "type": "gallery",
     "id": "5e8a244568b1cfd9812d18c98938a5ec2b0fc52e5ac41a06aff724f32d455b67i0",
     "slug": "sats"
+  },
+  {
+    "name": "Sats & Fats BMX VS Skateboard",
+    "type": "gallery",
+    "id": "74ab6898ea7c1a74dad36fb21908a250e66a728fb74f4d5dd05f63182e1eda17i0",
+    "slug": "sats-and-fats-bmx-vs-skateboard",
+    "x": "SatoshiMsak2026"
   },
   {
     "name": "Savages",
@@ -6836,6 +6864,13 @@
     ],
     "slug": "sparrow",
     "x": "tbdoubleu"
+  },
+  {
+    "name": "Spell Drifters",
+    "type": "gallery",
+    "id": "ba0a911d45db8b0ffff599e139b616e59c057f2f90967756ccf68a8973f2184bi0",
+    "slug": "spell-drifters",
+    "x": "bogvoyager"
   },
   {
     "name": "SPELLBOUND",
@@ -7922,6 +7957,13 @@
     "type": "gallery",
     "id": "bee1003f87176f109665b76bae55053801c6ba003c94c0bd3fb5da80cf55c69ci0",
     "slug": "villagers"
+  },
+  {
+    "name": "Vintage Harley-Davidson Photography",
+    "type": "gallery",
+    "id": "aedc67682734204b1c91b20fb26c0a403e94e3cb0040a1735c9cb605bc7aea8fi0",
+    "slug": "vintage-harley-davidson-photography",
+    "x": "SatoshiMsak2026"
   },
   {
     "name": "Visible Violets",
