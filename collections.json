@@ -2297,6 +2297,13 @@
     "x": "fomojis"
   },
   {
+    "name": "Cursed Sats by Harto",
+    "type": "gallery",
+    "id": "96520eb6ca609fa7d7614db770690eaddfa946557bf83cb3ab0d51bec72dabcei0",
+    "slug": "cursed-sats",
+    "x": "harto_fr"
+  },
+  {
     "name": "Cursed Screenz",
     "type": "gallery",
     "id": "fa5b89d356f8d5eb29d57714a87c68784e7923c5fb9f33eadfb95cbf308fba16i0",
@@ -3692,6 +3699,14 @@
     "id": "1ce4c25191f982752c7d2665f95e105aa6d8102d049811a1e0e285c8da676092i0",
     "slug": "handshake-ordinals",
     "x": "skyinclude1"
+  },
+  {
+    "name": "Hash Rain by KissMyHash",
+    "type": "parent",
+    "ids": [
+      "2da64407a2a2503e0ba5a474893215cbee1f7d534bf8c63a33cfe1ca1209c28ai0"
+    ],
+    "slug": "kmh-hash-rain"
   },
   {
     "name": "Hashed",
